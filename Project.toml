@@ -12,7 +12,7 @@ TiffImages = "731e570b-9d59-4bfa-96dc-6df516fadf69"
 
 [compat]
 ColorTypes = "0.11, 0.12"
-FixedPointNumbers = "0.8"
+FixedPointNumbers = "0.8, 0.9"
 MappedArrays = "0.4"
 StaticArrays = "1.9"
 TiffImages = "0.11"
